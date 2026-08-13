@@ -154,7 +154,7 @@
       "description": "设定USB-PD协议交涉的超时时限；为兼容某些QC电源而设 <x100ms（亳秒）>"
     },
     "USBPDMode": {
-      "displayText": "PD\nVPDO",
+      "displayText": "\nPD",
       "description": "启用PPS和EPR快充支持"
     },
     "BoostTemperature": {
@@ -178,59 +178,59 @@
       "description": "焊接模式时，同时长按两个按键启用按键锁定 <增=只容许增热模式 | 全=完全锁定>"
     },
     "ProfilePhases": {
-      "displayText": "配置阶数",
+      "displayText": "\n档阶数",
       "description": "配置模式下的阶段数量"
     },
     "ProfilePreheatTemp": {
-      "displayText": "预热温度",
+      "displayText": "\n预热",
       "description": "配置开始时的目标温度"
     },
     "ProfilePreheatSpeed": {
-      "displayText": "预热速度",
+      "displayText": "\n预速",
       "description": "将以此速度进行预热 (度/秒)"
     },
     "ProfilePhase1Temp": {
-      "displayText": "阶段1温度",
+      "displayText": "\n1温度",
       "description": "此阶段结束时的目标温度"
     },
     "ProfilePhase1Duration": {
-      "displayText": "阶段1时间",
+      "displayText": "\n1时间",
       "description": "此阶段的目标持续时间（秒）"
     },
     "ProfilePhase2Temp": {
-      "displayText": "阶段2温度",
+      "displayText": "\n2温度",
       "description": "此阶段结束时的目标温度"
     },
     "ProfilePhase2Duration": {
-      "displayText": "阶段2时间",
+      "displayText": "\n2时间",
       "description": "此阶段的目标持续时间（秒）"
     },
     "ProfilePhase3Temp": {
-      "displayText": "阶段3温度",
+      "displayText": "\n3温度",
       "description": "此阶段结束时的目标温度"
     },
     "ProfilePhase3Duration": {
-      "displayText": "阶段3时间",
+      "displayText": "\n3时间",
       "description": "此阶段的目标持续时间（秒）"
     },
     "ProfilePhase4Temp": {
-      "displayText": "阶段4温度",
+      "displayText": "\n4温度",
       "description": "此阶段结束时的目标温度"
     },
     "ProfilePhase4Duration": {
-      "displayText": "阶段4时间",
+      "displayText": "\n4时间",
       "description": "此阶段的目标持续时间（秒）"
     },
     "ProfilePhase5Temp": {
-      "displayText": "阶段5温度",
+      "displayText": "\n5温度",
       "description": "此阶段结束时的目标温度"
     },
     "ProfilePhase5Duration": {
-      "displayText": "阶段5时间",
+      "displayText": "\n5时间",
       "description": "此阶段的目标持续时间（秒）"
     },
     "ProfileCooldownSpeed": {
-      "displayText": "冷却速度",
+      "displayText": "\n冷却",
       "description": "在配置模式结束时以此速度进行冷却（度/秒）"
     },
     "MotionSensitivity": {
@@ -254,7 +254,7 @@
       "description": "霍尔效应传感器用作启动待机模式的灵敏度 <1=最低灵敏度 | ... | 9=最高灵敏度>"
     },
     "HallEffSleepTimeout": {
-      "displayText": "霍尔传感器休眠时间",
+      "displayText": "\n霍尔休",
       "description": "当霍尔传感器检测值高于阈值时，进入“睡眠模式”前的间隔时间"
     },
     "TemperatureUnit": {
@@ -278,7 +278,7 @@
       "description": "调校温度时更换加减键的方向"
     },
     "ReverseButtonSettings": {
-      "displayText": "\n调换 A B键",
+      "displayText": "\nA/B对调",
       "description": "调换设定菜单中按键的功能"
     },
     "AnimSpeed": {
@@ -346,7 +346,7 @@
       "description": ""
     },
     "SolderingTipType": {
-      "displayText": "焊接头类型",
+      "displayText": "\n烙头型",
       "description": "选择安装合适的尖端类型"
     }
   }
